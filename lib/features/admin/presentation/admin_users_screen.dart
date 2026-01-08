@@ -56,6 +56,7 @@ class _AdminUsersScreenState extends State<AdminUsersScreen> {
       }
     }
 
+    if (!mounted) return;
     final ok = await showDialog<bool>(
       context: context,
       builder: (_) => AlertDialog(
